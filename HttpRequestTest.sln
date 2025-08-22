@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HttpRequestTest", "HttpRequestTest.csproj", "{938A5441-96B4-4E58-B004-FA34EC9F0CBB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{938A5441-96B4-4E58-B004-FA34EC9F0CBB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{938A5441-96B4-4E58-B004-FA34EC9F0CBB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{938A5441-96B4-4E58-B004-FA34EC9F0CBB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{938A5441-96B4-4E58-B004-FA34EC9F0CBB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {379E2464-2776-45D6-82E8-C1A597B8DFA9}
+	EndGlobalSection
+EndGlobal
