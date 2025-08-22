@@ -1,6 +1,29 @@
+# Ignore compilation files
+bin/
+obj/
+
+# Ignore user files
+*.user
+*.suo
+
+# Ignore log files
+*.log
+
+# Ignore database local files
+*.sqlite3
+*.db
+
 # Ignore environment variable files
 .env
 
 # Ignore temporary files
+*.log
 *.tmp
 *.temp
+
+# Ignore nuget packages
+*.nupkg
+*.snupkg
+
+# Ignore Visual Studio Code settings
+.vscode/
